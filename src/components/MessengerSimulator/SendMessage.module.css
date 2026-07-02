@@ -1,0 +1,14 @@
+.button {
+  background: url(https://cdn-icons-png.flaticon.com/512/6492/6492707.png)
+    no-repeat center/cover #fff;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  width: 90%;
+  gap: 10px;
+}

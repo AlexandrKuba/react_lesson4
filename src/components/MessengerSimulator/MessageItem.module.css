@@ -1,0 +1,30 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 5px;
+  .text {
+    text-align: left;
+    word-break: break-all;
+    border-radius: 15px;
+    background-color: #29b9ee;
+    padding: 5px;
+    font-size: 14px;
+  }
+  .likesBody {
+    display: flex;
+    font-size: 10px;
+    overflow-wrap: break-word;
+    gap: 5px;
+    min-width: 57px;
+  }
+  img {
+    max-width: 20px;
+    cursor: pointer;
+    transition: scale 0.3s;
+  }
+  img:hover {
+    scale: 1.1;
+  }
+}

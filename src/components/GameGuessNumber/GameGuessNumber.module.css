@@ -1,0 +1,14 @@
+.container {
+  background-color: #fff;
+  box-sizing: border-box;
+  border: 2px solid #1628ce;
+  border-radius: 15px;
+  color: #000;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+.msg {
+  grid-column: span 2;
+}

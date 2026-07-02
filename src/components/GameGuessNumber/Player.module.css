@@ -1,0 +1,33 @@
+.container {
+  position: relative;
+}
+.gameOver {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: #339ff8a0;
+}
+h2 {
+  color: #000;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.number:not(:disabled) {
+  background-color: yellow;
+  color: #000;
+}
+.button:not(:disabled) {
+  background-color: green;
+}
+.wasNums {
+  display: flex;
+  gap: 10px;
+}

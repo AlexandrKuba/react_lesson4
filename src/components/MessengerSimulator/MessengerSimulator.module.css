@@ -1,0 +1,13 @@
+.container {
+  background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ1egFgnrdcdpBlEPbHqjsWoXVz5jtHsINV59vQKqbusLVqmQgPV6Oe3Y&s=10)
+    no-repeat center/cover;
+  max-width: 400px;
+  height: 100vh;
+  color: #fff;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 10px;
+}

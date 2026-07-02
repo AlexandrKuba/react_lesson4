@@ -1,0 +1,16 @@
+.container {
+  grid-column: span 2;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.number {
+  border: 1px solid #000;
+  width: 27px;
+  height: 27px;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
